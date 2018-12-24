@@ -4,7 +4,7 @@ javatool
 * dspfields  
   javaクラスのフィールド一覧を表示するプログラム 
   - フィールド名、修飾子、フィールドタイプ
-![dspfields](https://github.com/siranovel/javatool/blob/master/images/pkgDspDspField.jpg)
+![dspfields](https://github.com/siranovel/javatool/blob/master/images/pkgDspField.jpg)
 
 * dspjarfileinfo  
   jarファイルの情報を表示するツールです。

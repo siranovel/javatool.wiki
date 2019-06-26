@@ -37,5 +37,11 @@ javatool
   - uses
   - providers
 ![dspmodinfo](https://github.com/siranovel/javatool/blob/master/images/pkgDspModInfo.jpg)
+
 * dspjvmflags  
-　jvmのflag情報を表示するプログラム
+  jvmのflag情報を表示するプログラム  
+![dspjvmflags](https://github.com/siranovel/javatool/blob/master/images/pkgJVMFlags.jpg)
+
+* dspjvciprop  
+  JVMCIプロパティ情報を表示するプログラム
+![dspjvmflags](https://github.com/siranovel/javatool/blob/master/images/pkgJVMCIProp.jpg)

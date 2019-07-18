@@ -2,7 +2,7 @@ dspmethods
 ==========
 javaクラスの情報を表示するプログラム
 
-* 表示項目  
+* 表示項目
   - 修飾子
   - パラメータタイプ
   - リターンタイプ
@@ -12,7 +12,6 @@ javaクラスの情報を表示するプログラム
   $ dspmethods フルクラス名
 
 * 出力サンプル  
-
 <pre>
 $ dspmethods フルクラス名
 -- constructorProc --

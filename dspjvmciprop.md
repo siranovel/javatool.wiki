@@ -2,7 +2,7 @@ dspjvmciprop
 ===========
   JVMCIプロパティ情報を表示するプログラム
   
-* 表示項目  
+* 表示項目
 
 * 使い方  
   $ dspjvmciprop

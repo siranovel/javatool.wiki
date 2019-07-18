@@ -2,7 +2,7 @@ dspScriptEngine
 ===============
   javaのスクリプトエンジン情報を表示するプログラム
 
-* 表示項目  
+* 表示項目
   - エンジン名
   - エンジンバージョン
   - 対応言語名
@@ -15,7 +15,6 @@ dspScriptEngine
   $ dspscrteng
 
 * 出力サンプル  
-
 <pre>
 $ dspscrteng
 Engine name: Oracle Nashorn
@@ -39,5 +38,5 @@ Short Name: ecmascript
 * クラス図  
 ![dspscripteng](https://github.com/siranovel/javatool/blob/master/images/pkgDspScriptEngine.jpg)
 
-* シーケンス図
+* シーケンス図  
 ![dspscripteng](https://github.com/siranovel/javatool/blob/master/images/sdDspScriptEngine.jpg)

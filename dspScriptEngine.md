@@ -1,0 +1,43 @@
+dspScriptEngine
+===============
+  javaのスクリプトエンジン情報を表示するプログラム
+
+* 表示項目  
+  - エンジン名
+  - エンジンバージョン
+  - 対応言語名
+  - 対応言語バージョン
+  - 対応拡張子
+  - 対応MIME Type
+  - 対応ショート名
+
+* 使い方  
+  $ dspscrteng
+
+* 出力サンプル  
+
+<pre>
+$ dspscrteng
+Engine name: Oracle Nashorn
+Engine version: 11.0.3
+Language name: ECMAScript
+Language version: ECMA - 262 Edition 5.1
+Extension: js
+MimeType: application/javascript
+MimeType: application/ecmascript
+MimeType: text/javascript
+MimeType: text/ecmascript
+Short Name: nashorn
+Short Name: Nashorn
+Short Name: js
+Short Name: JS
+Short Name: JavaScript
+Short Name: javascript
+Short Name: ECMAScript
+Short Name: ecmascript
+</pre>
+* クラス図  
+![dspscripteng](https://github.com/siranovel/javatool/blob/master/images/pkgDspScriptEngine.jpg)
+
+* シーケンス図
+![dspscripteng](https://github.com/siranovel/javatool/blob/master/images/sdDspScriptEngine.jpg)

@@ -58,5 +58,5 @@ ccstrlist AOTLibrary                               =
 * クラス図  
 ![dspjvmflags](https://github.com/siranovel/javatool/blob/master/images/pkgJVMFlags.jpg)
 
-* シーケンス図
+* シーケンス図  
 ![dspjvmflags](https://github.com/siranovel/javatool/blob/master/images/sdJVMFlags.jpg)

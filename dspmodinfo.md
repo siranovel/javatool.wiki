@@ -2,7 +2,7 @@ dspmodinfo
 ==========
   javaクラスのModule情報を表示するプログラム
 
-* 表示項目  
+* 表示項目
   - Module名
   - Version
   - requires
@@ -14,9 +14,7 @@ dspmodinfo
 * 使い方  
   $ dspmodinfo フルクラス名
 
-
 * 出力サンプル  
-
 <pre>
 $ dspmodinfo jdk.nio.zipfs.ZipCoder
 Module name:jdk.zipfs
@@ -33,5 +31,5 @@ providers:
 * クラス図  
 ![dspmodinfo](https://github.com/siranovel/javatool/blob/master/images/pkgDspModInfo.jpg)
 
-* シーケンス図
+* シーケンス図  
 ![dspmodinfo](https://github.com/siranovel/javatool/blob/master/images/sdDspModInfo.jpg)

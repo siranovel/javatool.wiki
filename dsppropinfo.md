@@ -2,7 +2,7 @@ dsppropinfo
 ===========
 javaのシステムプロパティ情報を表示するプログラム
 
-* 表示項目  
+* 表示項目
   - key
   - 値
 
@@ -10,7 +10,6 @@ javaのシステムプロパティ情報を表示するプログラム
   $ dsppropinfo
 
 * 出力サンプル  
-
 <pre>
 $ dsppropinfo
 awt.toolkit:
@@ -39,5 +38,5 @@ sun.arch.data.model:
 * クラス図  
 ![dsppropinfo](https://github.com/siranovel/javatool/blob/master/images/pkgDspPropInfo.jpg)
 
-* シーケンス図
+* シーケンス図  
 ![dsppropinfo](https://github.com/siranovel/javatool/blob/master/images/sdDspPropInfo.jpg)

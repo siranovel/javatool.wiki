@@ -51,5 +51,5 @@ graal.BenchmarkCountersDumpStatic = false                                [Boolea
 * クラス図  
 ![dspjvmciprop](https://github.com/siranovel/javatool/blob/master/images/pkgJVMCIProp.jpg)
 
-* シーケンス図
+* シーケンス図  
 ![dspjvmciprop](https://github.com/siranovel/javatool/blob/master/images/sdJVMCIProp.jpg)

@@ -34,6 +34,7 @@ BYTES
       修飾子: public static final  
    fieldType: int  
 </pre>
+
 * クラス図  
 ![dspfields](https://github.com/siranovel/javatool/blob/master/images/pkgDspField.jpg)
 

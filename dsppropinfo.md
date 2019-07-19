@@ -10,6 +10,7 @@ javaのシステムプロパティ情報を表示するプログラム
   $ dsppropinfo
 
 * 出力サンプル  
+
 <pre>
 $ dsppropinfo
 awt.toolkit:

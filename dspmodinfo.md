@@ -15,6 +15,7 @@ dspmodinfo
   $ dspmodinfo フルクラス名
 
 * 出力サンプル  
+
 <pre>
 $ dspmodinfo jdk.nio.zipfs.ZipCoder
 Module name:jdk.zipfs

@@ -10,4 +10,5 @@ javatool
   - [dspmodinfo](dspmodinfo)
   - [dspjvmflags](dspjvmflags)
   - [dspjvmciprop](dspjvmciprop)
+  - [dspinterfaces](dspinterfaces)
   

@@ -11,4 +11,5 @@ javatool
   - [dspjvmflags](dspjvmflags)
   - [dspjvmciprop](dspjvmciprop)
   - [dspinterfaces](dspinterfaces)
-  
+  - [dspcmpldirct](dspcmpldirct)
+   

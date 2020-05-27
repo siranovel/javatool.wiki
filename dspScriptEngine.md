@@ -2,7 +2,7 @@ dspScriptEngine
 ===============
   javaのスクリプトエンジン情報を表示するプログラム
 
-* 表示項目
+* 表示項目  
   - エンジン名
   - エンジンバージョン
   - 対応言語名
@@ -17,9 +17,18 @@ dspScriptEngine
 * 出力サンプル  
 
 <pre>
-$ dspscrteng
+./dspscrteng /opt/jruby/jruby-9.2.11.0/lib
+Engine name: JSR 223 JRuby Engine
+Engine version: 9.2.11.0
+Language name: ruby
+Language version: jruby 9.2.11.0
+Extension: rb
+MimeType: application/x-ruby
+Short Name: ruby
+Short Name: jruby
+
 Engine name: Oracle Nashorn
-Engine version: 11.0.3
+Engine version: 11.0.7
 Language name: ECMAScript
 Language version: ECMA - 262 Edition 5.1
 Extension: js
@@ -36,9 +45,8 @@ Short Name: javascript
 Short Name: ECMAScript
 Short Name: ecmascript
 </pre>
-
 * クラス図  
 ![dspscripteng](https://github.com/siranovel/javatool/blob/master/images/pkgDspScriptEngine.jpg)
 
-* シーケンス図  
+* シーケンス図
 ![dspscripteng](https://github.com/siranovel/javatool/blob/master/images/sdDspScriptEngine.jpg)

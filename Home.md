@@ -12,4 +12,5 @@ javatool
   - [dspjvmciprop](dspjvmciprop)
   - [dspinterfaces](dspinterfaces)
   - [dspcmpldirct](dspcmpldirct)
-   
+  - [dspmodpthinfo](dspmodpthinfo)
+    

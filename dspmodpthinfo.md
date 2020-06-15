@@ -2,16 +2,16 @@ dspmodpthinfo
 =============
   module path 情報を表示するプログラム
   
-表示項目
-・isOpen
-・isAutomatic
-・Version
-・requires
-・exports
-・opens
-・uses
-・providers
-・packages
+* 表示項目
+  - isOpen
+  - isAutomatic
+  - Version
+  - requires
+  - exports
+  - opens
+  - uses
+  - providers
+  - packages
 
 * 使い方  
   $ dspmodpthinfo modulePath

@@ -24,13 +24,19 @@ isOpen:false
 isAutomatic:true
 version:42.2.9
 --- requires ---
-java.base
+java.base Modifier: MANDATED
 --- exports ---
 --- opens ---
 --- uses ---
 --- provides ---
 java.sql.Driver
 --- packages ---
+org.postgresql.replication.fluent
+org.postgresql.shaded.com.ongres.scram.common
+org.postgresql.translation
+org.postgresql.shaded.com.ongres.scram.common.bouncycastle.pbkdf2
+org.postgresql.replication.fluent.logical
+org.postgresql.replication
 org.postgresql.core
 org.postgresql.jdbc3
 org.postgresql.jdbc2
@@ -64,12 +70,7 @@ org.postgresql.shaded.com.ongres.scram.common.bouncycastle.base64
 org.postgresql.osgi
 org.postgresql.fastpath
 org.postgresql.ssl.jdbc4
-org.postgresql.replication.fluent
-org.postgresql.shaded.com.ongres.scram.common
-org.postgresql.translation
-org.postgresql.shaded.com.ongres.scram.common.bouncycastle.pbkdf2
-org.postgresql.replication.fluent.logical
-org.postgresql.replication
+
 
 </pre>
 * クラス図  

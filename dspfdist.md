@@ -2,9 +2,9 @@ dspfdist
 ========
 F分布表を表示するプログラム
 
-* 表示項目  
- - 確率
- - F値
+* 表示項目
+  - 確率
+  - F値
 
 * 使い方  
 $ dspfdist <commons math3 Module Path> <nf> <df>

@@ -7,10 +7,13 @@ javatool
   - [dspmethods](dspmethods)
   - [dsppropinfo](dsppropinfo)
   - [dspScriptEngine](dspScriptEngine)
-  - [dspmodinfo](dspmodinfo)
   - [dspjvmflags](dspjvmflags)
   - [dspjvmciprop](dspjvmciprop)
   - [dspinterfaces](dspinterfaces)
   - [dspcmpldirct](dspcmpldirct)
   - [dspmodpthinfo](dspmodpthinfo)
-    
+  - dspdistribution
+    - [dspfdist](dspfdist)
+    - [dspndist](dspndist)
+    - [dsptdist](dsptdist)
+     

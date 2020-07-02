@@ -7,7 +7,8 @@ dspndist
   - Z値
 
 * 使い方  
-$ dspndist <commons math3 Module Path>
+$ dspndist commonsMath3ModuleP n  
+0 < n
 
 * 出力サンプル  
 

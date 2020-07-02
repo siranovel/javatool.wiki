@@ -7,7 +7,9 @@ dsptdist
   - T値
 
 * 使い方  
-$ dsptdist <commons math3 Module Path> <df>
+$ dsptdist commonsMath3ModulePath df  | dt  
+0 < df  
+0 < dt < 1
 
 * 出力サンプル  
 

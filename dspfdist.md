@@ -7,7 +7,11 @@ F分布表を表示するプログラム
   - F値
 
 * 使い方  
-$ dspfdist <commons math3 Module Path> <nf> <df>
+$ dspfdist ModulePath nf df dt  
+
+0 < nf  
+0 < df  
+0 < dt < 1
 
 * 出力サンプル  
 

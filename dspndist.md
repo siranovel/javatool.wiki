@@ -7,7 +7,7 @@ dspndist
   - Z値
 
 * 使い方  
-$ dspndist commonsMath3ModuleP n  
+$ dspndist commonsMath3ModuleP | n  
 0 < n
 
 * 出力サンプル  

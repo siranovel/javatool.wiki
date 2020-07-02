@@ -7,7 +7,7 @@ F分布表を表示するプログラム
   - F値
 
 * 使い方  
-$ dspfdist ModulePath nf df dt  
+$ dspfdist ModulePath nf df | dt  
 
 0 < nf  
 0 < df  

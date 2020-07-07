@@ -16,4 +16,6 @@ javatool
     - [dspfdist](dspfdist)
     - [dspndist](dspndist)
     - [dsptdist](dsptdist)
+    - [dspbdist](dspbdist)
+    - [dsplogndist](dsplogndist)
      

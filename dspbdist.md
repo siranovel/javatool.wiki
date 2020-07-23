@@ -8,10 +8,12 @@ dspbdist
   - 0.9
   
 * 使い方  
-ベルヌーイ試行  
-$ dspbdist JFreeChartModulePath | n  
-大数の弱法則  
-$ dspbdist2 JFreeChartModulePath
+
+  ベルヌーイ試行  
+  $ dspbdist JFreeChartModulePath | n  
+
+  大数の弱法則及び中心極限定理  
+  $ dspbdist2 JFreeChartModulePath
 
 * 出力サンプル  
 $ ./dspbdist lib  

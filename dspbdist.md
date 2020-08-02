@@ -9,11 +9,14 @@ dspbdist
   
 * 使い方  
 
-  ベルヌーイ試行  
+  大数の強法則  
   $ dspbdist JFreeChartModulePath | n  
 
-  大数の弱法則及び中心極限定理  
-  $ dspbdist2 JFreeChartModulePath
+  大数の弱法則  
+  $ dspbdist2 JFreeChartModulePath  
+
+  確率積分の近似  
+  $ dspbdist3 JFreeChartModulePath
 
 * 出力サンプル  
 $ ./dspbdist lib  
@@ -22,6 +25,9 @@ $ ./dspbdist lib
 
 $ ./dspbdist2 lib  
 ![dspbdist2](https://github.com/siranovel/javatool/blob/master/images/weekLawOfLargeNums.jpg)
+
+$ ./dspbdist3 lib  
+![dspbdist3](https://github.com/siranovel/javatool/blob/master/images/approxOfStochIntegral.jpg)
 
 * クラス図  
 ![dspbdist](https://github.com/siranovel/javatool/blob/master/images/pkgDspBDist.jpg)

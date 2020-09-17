@@ -16,4 +16,5 @@ javatool
     - [dspbdist](dspbdist)
     - [dspbdist2](dspbdist2)
     - [dspbdist3](dspbdist3)
+  - [dspagentprop](dspagentprop)
  

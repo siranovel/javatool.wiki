@@ -1,21 +1,16 @@
 dspbdist3
 ========
-確率積分の近似
+2項分布で多数が正しい確率を表示する
 
-* 表示項目
-  - 分散:0.05
-  - 分散:0.03
-  - 分散:0.01
-  
 * 使い方  
 
 確率積分の近似
-$ dspbdist3 JFreeChartModulePath
+$ dspbdist3 JFreeChartModulePath 確率 | 回数
 
 * 出力サンプル  
 
-$ ./dspbdist3 lib  
-![dspbdist3](https://github.com/siranovel/javatool/blob/master/images/approxOfStochIntegral.jpg)
+$ ./dspbdist3 lib  0.55
+![dspbdist3](https://github.com/siranovel/javatool/blob/master/images/condorcet.jpg)
 
 * クラス図  
 ![dspbdist3](https://github.com/siranovel/javatool/blob/master/images/pkgDspBDist3.jpg)

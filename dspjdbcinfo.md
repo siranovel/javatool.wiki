@@ -149,5 +149,7 @@ readOnlyMode transaction
 
 
 * クラス図  
+![dspjdbcinfo](https://github.com/siranovel/javatool/blob/master/images/pkgDspJdbcInfo.jpg)
 
 * シーケンス図  
+![dspjdbcinfo](https://github.com/siranovel/javatool/blob/master/images/sdDspJdbcInfo.jpg)

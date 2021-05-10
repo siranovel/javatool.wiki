@@ -9,6 +9,7 @@ javatool
   - [dspScriptEngine](dspScriptEngine)
   - [dspinterfaces](dspinterfaces)
   - [dspmodpthinfo](dspmodpthinfo)
+  - [dspjdbcinfo](dspjdbcinfo)
   - dspdistribution
     - [dspbdist](dspbdist)
     - [dspbdist2](dspbdist2)
